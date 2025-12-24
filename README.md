@@ -12,7 +12,7 @@
 
 *Transform messy, real-world datasets into clean, actionable insights with minimal human intervention*
 
-[Features](#-features) • [Demo](#-demo) • [Installation](#-installation) • [Usage](#-usage) • [API](#-api-documentation) • [Contributing](#-contributing)
+[Features](#-features) • [Installation](#-installation) • [Usage](#-usage) • [API](#-api-documentation) • [Contributing](#-contributing)
 
 </div>
 
@@ -187,8 +187,8 @@ graph TB
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/autoinsight-ai.git
-   cd autoinsight-ai
+   git clone https://github.com/k3evlar/AutoInsight-AI.git
+   cd AutoInsight-AI
    ```
 
 2. **Navigate to backend directory**
@@ -573,7 +573,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👥 Authors
 
-- **Your Name** - Initial work - [@yourusername](https://github.com/yourusername)
+- **Ansh** - Initial work - [@k3evlar](https://github.com/k3evlar)
 
 ---
 
@@ -588,9 +588,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact & Support
 
-- **Issues**: [GitHub Issues](https://github.com/yourusername/autoinsight-ai/issues)
-- **Email**: your.email@example.com
-- **Documentation**: [Wiki](https://github.com/yourusername/autoinsight-ai/wiki)
+- **Issues**: [GitHub Issues](https://github.com/k3evlar/AutoInsight-AI/issues)
+- **Documentation**: [Wiki](https://github.com/k3evlar/AutoInsight-AI/wiki)
 
 ---
 
@@ -620,7 +619,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 Made with ❤️ for data enthusiasts
 
-[Report Bug](https://github.com/yourusername/autoinsight-ai/issues) • [Request Feature](https://github.com/yourusername/autoinsight-ai/issues)
+[Report Bug](https://github.com/k3evlar/AutoInsight-AI/issues) • [Request Feature](https://github.com/k3evlar/AutoInsight-AI/issues)
 
 </div>
 

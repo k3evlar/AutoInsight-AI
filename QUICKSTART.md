@@ -15,8 +15,8 @@ Before you begin, ensure you have:
 ### Step 1: Clone the Repository (1 min)
 
 ```bash
-git clone https://github.com/yourusername/autoinsight-ai.git
-cd autoinsight-ai
+git clone https://github.com/k3evlar/AutoInsight-AI.git
+cd AutoInsight-AI
 ```
 
 ### Step 2: Backend Setup (2 min)
@@ -165,7 +165,7 @@ Now that you're set up:
 ## 🆘 Need Help?
 
 - **Documentation**: Check the [main README](README.md)
-- **Issues**: Report bugs on [GitHub Issues](https://github.com/yourusername/autoinsight-ai/issues)
+- **Issues**: Report bugs on [GitHub Issues](https://github.com/k3evlar/AutoInsight-AI/issues)
 - **Chat Setup**: See [CHAT_SETUP.md](backend/CHAT_SETUP.md)
 - **AI Features**: Read [AI_SUMMARY_FEATURE.md](AI_SUMMARY_FEATURE.md)
 
